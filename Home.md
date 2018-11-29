@@ -6,3 +6,4 @@ Version `0.4.1` provides the following features:
 * [Logger](logger);
 * [Cache](cache);
 * [Fetch](fetch);
+* [Application controller](application_controller);
